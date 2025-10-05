@@ -108,6 +108,9 @@ This allows testing real-world scenarios like latency and failures — without a
 This mechanism makes integration tests and UI responses feel realistic — allowing developers to validate retry logic, error handling, and loading states without needing a real backend.
 
 ---
+## ScreenShots
+<img src="assets/screenshots/home_screen_1.png" width="144" height="288"/> &nbsp;&nbsp; <img src="assets/screenshots/home_screen_2.png" width="144" height="288"/> &nbsp;&nbsp; <img src="assets/screenshots/restaurant_detail_screen_1.png" width="144" height="288"/> &nbsp;&nbsp; <img src="assets/screenshots/restaurant_detail_screen_2.png" width="144" height="288"/> 
+<img src="assets/screenshots/cart_screen_1.png" width="144" height="288"/> &nbsp;&nbsp; <img src="assets/screenshots/checkout_screen_1.png" width="144" height="288"/> &nbsp;&nbsp; <img src="assets/screenshots/order_confirmation_screen_1.png" width="144" height="288"/>
 
 ## 🧰 Tech Stack
 
